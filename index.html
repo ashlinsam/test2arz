@@ -569,7 +569,7 @@ html.live-tape #tapeFlow{display:none}
 const P = (id, n) => Array.from({length:n}, (_, i) => ({ id:`${id}-photo-0${i+1}`, src:null, caption:"", date:"", location:"" }));
 // spine: aged | black | clear     front: cream | ivory | transparent     label: sticker | pen | band | tape | typed
 const TAPES = [
-  { id:"01", token:"Hq7mT2vKpX", name:"Friend 01", audio:null, cassetteColor:"#682D39", spine:"aged", front:"cream", label:"sticker", photos:P("01",5) },
+  { id:"01", token:"Hq7mT2vKpX", name:"Friend 01", audio:"public_audio_tape-01.mp3", cassetteColor:"#682D39", spine:"aged", front:"cream", label:"sticker", photos:P("01",5) },
   { id:"02", token:"b3RnW8yLzQ", name:"Friend 02", audio:null, cassetteColor:"#3F5568", spine:"clear", front:"ivory", label:"pen",     photos:P("02",4) },
   { id:"03", token:"Vx5cJ1dGsE", name:"Friend 03", audio:null, cassetteColor:"#B08447", spine:"black", front:"transparent", label:"tape",    photos:P("03",3) },
   { id:"04", token:"pK9tY4aMwR", name:"Friend 04", audio:null, cassetteColor:"#6E7452", spine:"black", front:"cream", label:"band",    photos:P("04",5) },
